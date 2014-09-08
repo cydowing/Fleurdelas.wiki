@@ -2,7 +2,7 @@
 * [Basic usage](https://github.com/carbomap/faisdodo/wiki/Basic-Usage)
 * [Advance usage](https://github.com/carbomap/faisdodo/wiki/advance-usage)
     * [The Getter](https://github.com/carbomap/faisdodo/wiki/The-Getters)
-    * [The Setter]//(https://github.com/carbomap/faisdodo/wiki/The_Setter)
+    * [The Setter](#)
     * [Selection Methods](https://github.com/carbomap/faisdodo/wiki/selection)
     * [Graphic Methods](#)
     * [Output Methods](#)
