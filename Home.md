@@ -24,7 +24,7 @@ Fleurdelas has a user group where you can now post questions, report bugs or sug
 https://groups.google.com/forum/#!forum/fleur-de-las
 
 The latest release can be found in our Github repository
-http://https://github.com/carbomap/faisdodo/releases
+http://github.com/carbomap/faisdodo/releases
 
 The latest development sources can be found in our Github repository
 http://github.com/carbomap/faisdodo
