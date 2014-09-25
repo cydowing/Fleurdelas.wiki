@@ -3,10 +3,12 @@
 These methods allow the vizualisation of the data
 
 
-##### 3D data viewer
+##### fleurdelas::view() 
+
+Display object's data member into a 3D data viewer
 
 ```idl
-; Initialization of the object
+; Starting the 3D view
 dum = lasObj.view()
 ```
 
@@ -24,7 +26,7 @@ inputFile = Filepath('MiltonKeynes.las', ROOT_DIR=root, SUBDIRECTORY=['data'])
 lasobj.loadDataWithPath, inputFile = inputFile
 ```
 
-Load data into object/'s data member. 
+Load data into object's data member. 
 ```idl
 dum = lasobj.getData(/ALL)
 ```

@@ -4,5 +4,5 @@
     * [The Getter](https://github.com/carbomap/faisdodo/wiki/The-Getters)
     * [The Setter](#)
     * [Selection Methods](https://github.com/carbomap/faisdodo/wiki/selection)
-    * [Graphic Methods](#)
+    * [Graphic Methods](https://github.com/carbomap/fleurdelas/wiki/Graphic)
     * [Output Methods](#)
