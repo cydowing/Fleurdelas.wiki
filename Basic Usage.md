@@ -46,7 +46,7 @@ Result will be a structure (BBOX is a scalar) or an array of structure (other ca
 * ALL will load all the points of the file
 
 
-##### Some exemples
+##### Some examples
 ***
 
 To get all the points of the LAS file. Result is an array of structure (of LAS point)
