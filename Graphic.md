@@ -35,3 +35,8 @@ Display the data
 ```idl
 dum = lasobj.view()
 ```
+
+et voila !
+
+![Fleurdelas::view](https://github.com/carbomap/Saints/blob/Zulu/img/fleurdelas_viewer.jpg)
+
