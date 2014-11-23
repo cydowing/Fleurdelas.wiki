@@ -8,7 +8,7 @@
 The fleurdelas class is an IDL implementation of a LAS file reader/writer. The class object can read, write and manipulate points and/or full waveforms contained in the binary LAS file format.
 It can handle any LAS 1.0, 1.1, 1.2, 1.3 and 1.4 with point format from 0 to 10.
 
-This class object therefore is very well suited to access the point structure information or the waveform information for further process. It can also filter the point cloud and generate new LAS file. However, if you need to manipulate; the Variable Length Records or the Coordinates System we will recommend you to use LASTools as it is more adapted for this purpose.
+This class object therefore is very well suited to access the point structure information or the waveform information for further process. It can also filter the point cloud and generate new LAS file. However, if you need to manipulate; the Variable Length Records or the Coordinates System we will recommend you to use LAStools as it is more adapted for this purpose.
 
 
 
