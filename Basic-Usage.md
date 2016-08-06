@@ -11,20 +11,10 @@ The typical workflow for using Fleurdelas is the following.
 ##### Initialization of the object
 
 ```idl
-lasObj=Obj_New("fleurdelas")
+lasObj=fleurdelas(inputFile = '/path/to/file.las' [,LOGMODE])
 ```
 
-
-##### Linking the object to a LAS file
-
-```idl
-lasObj.loadDataWithPath, inputFile = '/path/to/file.las' [,TILESIZE = TILESIZE] [,/TILEDATA] [,LOGMODE]
-```
 ###### Available keywords
-
-* TILESIZE is will take a vector of floats values [xTileSize, yTileSize] that defines the size of the tiling in data unit.
-
-* TILEDATA is a keyword that enable the tilling right after linking the file to the object, if not TILESIZE is provided, then it will use the default size [300., 300.]. Note that might cause a problem if the data coordinates are in Degrees.
 
 * LOGMODE set how much verbose fleurdelas is. By default it will output everything to the console. It can be turn off or directed to a file. The available keywords are; QUIET|FILE. If FILE is setup then an additional LOG = '\path\to\file.log' needs to be provided. If no LOG keyword is provided, then a file named 'idl_console_output.log' will be created in the user directory.
 
